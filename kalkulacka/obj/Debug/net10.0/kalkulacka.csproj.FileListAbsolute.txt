@@ -1,0 +1,15 @@
+C:\Users\NTB\OneDrive\repos\Rekvalifikace\AA_SKOLENI\kalkulacka\bin\Debug\net10.0\kalkulacka.exe
+C:\Users\NTB\OneDrive\repos\Rekvalifikace\AA_SKOLENI\kalkulacka\bin\Debug\net10.0\kalkulacka.deps.json
+C:\Users\NTB\OneDrive\repos\Rekvalifikace\AA_SKOLENI\kalkulacka\bin\Debug\net10.0\kalkulacka.runtimeconfig.json
+C:\Users\NTB\OneDrive\repos\Rekvalifikace\AA_SKOLENI\kalkulacka\bin\Debug\net10.0\kalkulacka.dll
+C:\Users\NTB\OneDrive\repos\Rekvalifikace\AA_SKOLENI\kalkulacka\bin\Debug\net10.0\kalkulacka.pdb
+C:\Users\NTB\OneDrive\repos\Rekvalifikace\AA_SKOLENI\kalkulacka\obj\Debug\net10.0\kalkulacka.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\NTB\OneDrive\repos\Rekvalifikace\AA_SKOLENI\kalkulacka\obj\Debug\net10.0\kalkulacka.AssemblyInfoInputs.cache
+C:\Users\NTB\OneDrive\repos\Rekvalifikace\AA_SKOLENI\kalkulacka\obj\Debug\net10.0\kalkulacka.AssemblyInfo.cs
+C:\Users\NTB\OneDrive\repos\Rekvalifikace\AA_SKOLENI\kalkulacka\obj\Debug\net10.0\kalkulacka.csproj.CoreCompileInputs.cache
+C:\Users\NTB\OneDrive\repos\Rekvalifikace\AA_SKOLENI\kalkulacka\obj\Debug\net10.0\kalkulacka.sourcelink.json
+C:\Users\NTB\OneDrive\repos\Rekvalifikace\AA_SKOLENI\kalkulacka\obj\Debug\net10.0\kalkulacka.dll
+C:\Users\NTB\OneDrive\repos\Rekvalifikace\AA_SKOLENI\kalkulacka\obj\Debug\net10.0\refint\kalkulacka.dll
+C:\Users\NTB\OneDrive\repos\Rekvalifikace\AA_SKOLENI\kalkulacka\obj\Debug\net10.0\kalkulacka.pdb
+C:\Users\NTB\OneDrive\repos\Rekvalifikace\AA_SKOLENI\kalkulacka\obj\Debug\net10.0\kalkulacka.genruntimeconfig.cache
+C:\Users\NTB\OneDrive\repos\Rekvalifikace\AA_SKOLENI\kalkulacka\obj\Debug\net10.0\ref\kalkulacka.dll

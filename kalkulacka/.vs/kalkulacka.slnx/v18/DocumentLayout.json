@@ -1,0 +1,68 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\NTB\\OneDrive\\repos\\Rekvalifikace\\AA_SKOLENI\\kalkulacka\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7C4D2CF4-42BC-F1DA-983C-DBCD9B95F84A}|..\\kalkulackaTest\\kalkulackaTest.csproj|c:\\users\\ntb\\onedrive\\repos\\rekvalifikace\\aa_skoleni\\kalkulackatest\\test1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{340904CD-35BD-50BB-5B99-DE30BDBF00AA}|kalkulacka.csproj|c:\\users\\ntb\\onedrive\\repos\\rekvalifikace\\aa_skoleni\\kalkulacka\\kalkulacka.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{340904CD-35BD-50BB-5B99-DE30BDBF00AA}|kalkulacka.csproj|solutionrelative:kalkulacka.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{340904CD-35BD-50BB-5B99-DE30BDBF00AA}|kalkulacka.csproj|c:\\users\\ntb\\onedrive\\repos\\rekvalifikace\\aa_skoleni\\kalkulacka\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{340904CD-35BD-50BB-5B99-DE30BDBF00AA}|kalkulacka.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Test1.cs",
+              "DocumentMoniker": "C:\\Users\\NTB\\OneDrive\\repos\\Rekvalifikace\\AA_SKOLENI\\kalkulackaTest\\Test1.cs",
+              "RelativeDocumentMoniker": "..\\kalkulackaTest\\Test1.cs",
+              "ToolTip": "C:\\Users\\NTB\\OneDrive\\repos\\Rekvalifikace\\AA_SKOLENI\\kalkulackaTest\\Test1.cs",
+              "RelativeToolTip": "..\\kalkulackaTest\\Test1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-22T10:27:17.085Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Kalkulacka.cs",
+              "DocumentMoniker": "C:\\Users\\NTB\\OneDrive\\repos\\Rekvalifikace\\AA_SKOLENI\\kalkulacka\\Kalkulacka.cs",
+              "RelativeDocumentMoniker": "Kalkulacka.cs",
+              "ToolTip": "C:\\Users\\NTB\\OneDrive\\repos\\Rekvalifikace\\AA_SKOLENI\\kalkulacka\\Kalkulacka.cs",
+              "RelativeToolTip": "Kalkulacka.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA5wAoAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-22T10:14:07.806Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\NTB\\OneDrive\\repos\\Rekvalifikace\\AA_SKOLENI\\kalkulacka\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\NTB\\OneDrive\\repos\\Rekvalifikace\\AA_SKOLENI\\kalkulacka\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-22T10:10:07.405Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
