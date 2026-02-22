@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("kalkulackaTest")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b4459e875e7822fed7ab422a8cfca5a4d61b60c8")]
 [assembly: System.Reflection.AssemblyProductAttribute("kalkulackaTest")]
 [assembly: System.Reflection.AssemblyTitleAttribute("kalkulackaTest")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
